@@ -2,6 +2,8 @@
 
 Aplicação web que consulta a [PokéAPI](https://pokeapi.co) e mostra os dados de um Pokémon: imagem, altura, peso, tipos e fraquezas. A busca pode ser feita pelo **nome** do Pokémon ou por uma **habilidade**.
 
+**🔗 [Ver demonstração online](https://inglid-sandeski.github.io/buscador-pokemon/)**
+
 ![Tela inicial do buscador](docs/pokemon-inicio.png)
 
 ## ✨ Funcionalidades
@@ -23,15 +25,15 @@ Aplicação web que consulta a [PokéAPI](https://pokeapi.co) e mostra os dados 
 ## 📂 Estrutura
 
 ```text
-Pokemon-atv opc/
 ├── index.html   # campos de busca e área do resultado
 ├── main.css     # estilos
-└── main.js      # consultas à API e exibição dos dados
+├── main.js      # consultas à API e exibição dos dados
+└── docs/        # imagens usadas neste README
 ```
 
 ## ▶️ Como rodar
 
-Não precisa instalar nada. Abra o arquivo `Pokemon-atv opc/index.html` no navegador (é preciso ter internet para acessar a PokéAPI).
+Não precisa instalar nada: abra o `index.html` no navegador ou acesse a [demonstração online](https://inglid-sandeski.github.io/buscador-pokemon/). É preciso ter internet para acessar a PokéAPI.
 
 ## 🔭 Limitações conhecidas e próximos passos
 
@@ -42,5 +44,5 @@ Não precisa instalar nada. Abra o arquivo `Pokemon-atv opc/index.html` no naveg
 
 ## 👩‍💻 Autora
 
-**Inglid Sandeski**: estudante de Sistemas de Informação na UNEMAT.
-[GitHub](https://github.com/inglid-sandeski)
+**Inglid Sandeski**, estudante de Sistemas de Informação na UNEMAT.
+[Portfólio](https://inglid-sandeski.github.io) · [LinkedIn](https://www.linkedin.com/in/inglid-sandeski-1077861ba/) · [GitHub](https://github.com/inglid-sandeski)
